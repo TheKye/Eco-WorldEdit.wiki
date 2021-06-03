@@ -3,3 +3,9 @@
 * [[Installation]]
 ### Русский
 * [[Установка]]
+### Frânsk
+* [[Ynstallaasje]]
+### Deutsche
+* [[Installation]]
+### 中國人
+* [[程序的安裝]]
