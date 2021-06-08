@@ -1,11 +1,11 @@
 ### [[Introduction|Home]]
 ### English
-* [[Installation]]
+* [[Installation|EN-Installation]]
 ### Русский
-* [[Установка]]
+* [[Установка|RU-Installation]]
 ### Frânsk
-* [[Ynstallaasje]]
+* [[Ynstallaasje|FR-Installation]]
 ### Deutsche
-* [[Installation]]
+* [[Installation|DE-Installation]]
 ### 中國人
-* [[程序的安裝]]
+* [[程序的安裝|CH-Installation]]
