@@ -1,4 +1,4 @@
-### [[Introduction]]
+### [[Introduction|Home]]
 ### English
 * [[Installation|EN-Installation]]
 ### Русский
