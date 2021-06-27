@@ -7,7 +7,6 @@
 * [[Установка|RU-Installation]]
 * [[С чего начать|RU-QuickStart]]
 * [[Команды|RU-Commands]]
-** [[Команды|RU-Commands]]
 ### Frânsk
 * [[Ynstallaasje|FR-Installation]]
 ### Deutsche
