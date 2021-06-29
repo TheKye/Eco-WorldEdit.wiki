@@ -33,7 +33,7 @@
 ## Support Eco versions:
 | WE version|type|Eco version|
 |----------|:-------------:|------:|
-| 2.1.0|Pre-Release|9.2.0 - 9.3.5|
+| 2.1.0|Pre-Release|9.4.x|
 | 2.0.2|Release|9.2.0 - 9.3.5|
 | 2.0.1|Release|9.2.0 - 9.3.5|
 | 1.0.1|Release|9.0.0 - 9.3.5|
