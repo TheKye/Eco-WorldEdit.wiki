@@ -31,8 +31,9 @@
 /we version (/weversion) | for debugging gives you the current version when reporting bugs
 ```
 ## Support Eco versions:
-| WE version| Eco version|  Cool |
+| WE version|type|Eco version|
 |----------|:-------------:|------:|
-| 202|    9.3.5    |  |
-| 201|    9.3.5    |  |
-| 101|    9.0 - 9.3.5     |  |
+| 2.1.0|Pre-Release|9.2.0 - 9.3.5|
+| 2.0.2|Release|9.2.0 - 9.3.5|
+| 2.0.1|Release|9.2.0 - 9.3.5|
+| 1.0.1|Release|9.0.0 - 9.3.5|
