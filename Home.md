@@ -30,9 +30,9 @@
 /reset | Resets First and Second positions
 /we version (/weversion) | for debugging gives you the current version when reporting bugs
 ```
-Support Eco versions:
+## Support Eco versions:
 | WE version| Eco version|  Cool |
 |----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| 202|    9.3.5    |  |
+| 201|    9.3.5    |  |
+| 101|    9.0 - 9.3.5     |  |
