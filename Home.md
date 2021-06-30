@@ -14,14 +14,17 @@
 ### Selection
 ```
 /wand | Gives you the World Edit selection tool (left and right click to select an area).
-/rmwand | Remove wand
-/setpos1 | Set first position to where you are standing
-/setpos2 | Set second position to where you are standing
+/rmwand | Remove wand.
+/setpos1 | Set first position to where you are standing.
+/setpos2 | Set second position to where you are standing.
+/selClaim | Select current claim where player stands on ground level.
+/addclaim | Add current claim where player stands to the selection.
+/expclaim | Expands selection to include amount of claims in given direction or where player looking.
+/reset | Resets First and Second positions
 /expand <amount> <direction> | Resizes the selection in the direction where you are looking at
 /reduce <amount> <direction> | opposite of expand
 /shift <amount> <direction> | move selection
 /distr | Show information about current selection
-/reset | Resets First and Second positions
 ```
 ### Region operations
 ```
@@ -31,16 +34,17 @@
 /replace <replaceBlock>, <desiredBlock> | Lets you replace a specific block of a selection with a desired block.
 /replace <desiredBlock> | Replace everything except air with desired block
 /walls <blocktype> | Creates a wall inside the selection.
-/stack <amount> <direction> | "Stacks" the current selection
+/stack <amount> <direction> [offset] | "Stacks" the current selection
 /undo | Revert the last command. Can undo up to 10 commands
 ```
 ### Clipboard
 ```
-/copy | Copies a selection.
+/copy | Copies a selection to clipboard.
+/cut | Copies a selection to clipboard and Clear selected area.
 /paste | Pastes a copied selection from clipboard.
 /rotate <degree> | Rotate the clipboard
-/import <name> | Import a schematic file into clipboard
-/export <name> | Export the clipboard into a file
+/import <file> | Import Blueprint file into clipboard
+/export <file> | Export the clipboard into a Blueprint file
 ```
 
 ## Support Eco versions:
