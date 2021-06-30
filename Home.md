@@ -1,9 +1,14 @@
 ![welogo](https://cdn.discordapp.com/attachments/847368591997403166/848255991542710272/PR.jpg)
 # Welcome to the Eco-WorldEdit wiki!
 
-
 ## Commands
+### Information
+### Navigation
 ### Selection
+### Region operations
+### Clipboard
+### Utilities
+
 ```
 /worldedit (/we) | Display available commands
 /wand | Gives you the World Edit selection tool (left and right click to select an area).
