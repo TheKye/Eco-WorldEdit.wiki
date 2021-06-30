@@ -3,6 +3,7 @@
 
 
 ## Commands
+### Selection
 ```
 /worldedit (/we) | Display available commands
 /wand | Gives you the World Edit selection tool (left and right click to select an area).
