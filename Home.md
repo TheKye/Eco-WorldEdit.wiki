@@ -1,4 +1,4 @@
-![welogo](https://cdn.discordapp.com/attachments/847368591997403166/848255991542710272/PR.jpg)
+![welogo](https://image.modcdn.io/members/f32c/2417046/profile/pr.jpg)
 # Welcome to the Eco-WorldEdit wiki!
 
 ## Commands
