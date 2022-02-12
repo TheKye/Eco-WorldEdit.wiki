@@ -9,7 +9,7 @@
 ```
 ### Navigation
 ```
-/up <amount> | Teleports you up in the air.
+/upme <amount> | Teleports you up in the air.
 ```
 ### Selection
 ```
@@ -50,6 +50,7 @@
 ## Support Eco versions:
 | WE version|type|Eco version|
 |----------|:-------------:|------:|
+| 2.1.1|Release|9.4.x|
 | 2.1.0.1|BugFix|9.4.x|
 | 2.1.0|Release|9.4.x|
 | 2.0.2|Release|9.2.0 - 9.3.x|
