@@ -1,45 +1,45 @@
-## Commands
-### Information
+## Команды
+### Информация
 ```
-/worldedit (/we) | Display available commands
-/we version (/weversion) | for debugging gives you the current version when reporting bugs
+/worldedit (/we) | Отображение всех доступных команд WorlEdit
+/we version (/weversion) | Версия WorldEdit
 ```
-### Navigation
+### Навигация
 ```
-/upme <amount> | Teleports you up in the air.
+/upme <количество блоков> | Телепортирует игрока на указанное кол-во блоков вверх.
 ```
-### Selection
+### Выделение
 ```
-/wand | Gives you the World Edit selection tool (left and right click to select an area).
-/rmwand | Remove wand.
-/setpos1 | Set first position to where you are standing.
-/setpos2 | Set second position to where you are standing.
-/selClaim | Select current claim where player stands on ground level.
-/addclaim | Add current claim where player stands to the selection.
-/expclaim | Expands selection to include amount of claims in given direction or where player looking.
-/reset | Resets First and Second positions
-/expand <amount> <direction> | Resizes the selection in the direction where you are looking at
-/reduce <amount> <direction> | opposite of expand
-/shift <amount> <direction> | move selection
-/distr | Show information about current selection
+/wand | Получить инструмент WE для выделения области.
+/rmwand | Удалить инструмент WE.
+/setpos1 | Задать 1 координату по положению игрока.
+/setpos2 | Задать 2 координату по положению игрока.
+/selClaim | Выделить текущий участок (5х5) под игроком.
+/addclaim | Добавить текущий участок (5х5) под игроком к выделенной ранее области.
+/expclaim | Расширить выделенную область на указанное кол-во участков (5х5) в указанном направлении или направлении камеры.
+/reset | Сбросить координаты выделенной области. 
+/expand <количество> <направление> | Расширить область выделения.
+/reduce <количество> <направление> | Уменьшить область выделения.
+/shift <количество> <направление> | Сместить область выделения.
+/distr | Показать информацию о текущей выделенной области.
 ```
-### Region operations
+### Операции с выделенной областью
 ```
-/set <blocktype> | Set the selection to the desired <blocktype>.
-/we delete (/del) | Clear selected area. Same as /set Empty
-/move <amount> <direction> | move blocks in selection
-/replace <replaceBlock>, <desiredBlock> | Lets you replace a specific block of a selection with a desired block.
-/replace <desiredBlock> | Replace everything except air with desired block
-/walls <blocktype> | Creates a wall inside the selection.
-/stack <amount> <direction> [offset] | "Stacks" the current selection
-/undo | Revert the last command. Can undo up to 10 commands
+/set <Блок> | Заполнить выделенную область указанным блоком.
+/we delete (/del) | Очистить выделенную область.
+/move <количество> <направление> | Переместить выделенную область.
+/replace <Блок1>, <Блок2> | Заменить бло1 на блок2 в выделенной области..
+/replace <Блок> | Заменить все блоки на указанный блок за исключением блоков воздуха.
+/walls <Блок> | Создать стены по периметру выделенной области..
+/stack <количество> <направление> [Смещение] | Создать указанное количество областей в указанном направлении. 
+/undo | Отменить команду (Запоминает 10 последних команд).
 ```
 ### Clipboard
 ```
-/copy | Copies a selection to clipboard.
-/cut | Copies a selection to clipboard and Clear selected area.
-/paste | Pastes a copied selection from clipboard.
-/rotate <degree> | Rotate the clipboard
-/import <file> | Import Blueprint file into clipboard
-/export <file> | Export the clipboard into a Blueprint file
+/copy | Копирует выделенную область в буфер.
+/cut | Вырезает выделенную область в буфер.
+/paste | Вставить из буфера.
+/rotate <degree> | Повернуть блоки в буфере на 90/180/270 градусов по часовой стрелке и с - против часовой.
+/import <file> | Импортировать Blueprint в буфер.
+/export <file> | Экспортировать буфер в Blueprint.
 ```
