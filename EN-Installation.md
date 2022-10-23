@@ -3,6 +3,7 @@ In order for everything to work correctly, you need to install the version of th
 
 ### What My Eco version
 Client - Push ESC or Click Settings in main menu and look at the bottom left corner of the screen
+Server - look at first string in server console
 
 ### Support Eco versions:
 | WE version|type|Eco version|
@@ -18,9 +19,10 @@ Client - Push ESC or Click Settings in main menu and look at the bottom left cor
 
 ## Where Download WorldEdit
 * [Github](https://github.com/TheKye/Eco-WorldEdit/releases/ "Github")
-* [Official Eco Forum](https://forum.play.eco/filebase/file/352/ "Official Eco Forums")
 * [Eco.mod.io](https://eco.mod.io/ecoworldedit/ "Eco.mod.io")
+* [Official Eco Forum](https://forum.play.eco/filebase/file/352/ "Official Eco Forums")
 
 ## How Install WorldEdit
-
+Unzip the archive to the folder where the executable file of your server (EcoServer.exe) is located
+(Steam\steamapps\common\Eco\Eco_Data\Server\)
 
