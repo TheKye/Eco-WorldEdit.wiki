@@ -1,4 +1,10 @@
-## Support Eco versions:
+## Select WorldEdit version
+In order for everything to work correctly, you need to install the version of the WorldEdit corresponding to the version of the Eco game
+
+### What My Eco version
+Client - Push ESC or Click Settings in main menu and look at the bottom left corner of the screen
+
+### Support Eco versions:
 | WE version|type|Eco version|
 |----------|:-------------:|------:|
 | 2.3.0|Release|9.6.x|
@@ -9,3 +15,12 @@
 | 2.0.2|Release|9.2.0 - 9.3.x|
 | 2.0.1|Release|9.2.0 - 9.3.x|
 | 1.0.1|Release|9.0.0 - 9.3.x|
+
+## Where Download WorldEdit
+* [Github](https://github.com/TheKye/Eco-WorldEdit/releases/ "Github")
+* [Official Eco Forum](https://forum.play.eco/filebase/file/352/ "Official Eco Forums")
+* [Eco.mod.io](https://eco.mod.io/ecoworldedit/ "Eco.mod.io")
+
+## How Install WorldEdit
+
+
