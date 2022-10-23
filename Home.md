@@ -5,7 +5,7 @@
 * [[Installation|EN-Installation]]
 * [[Quick Start|EN-QuickStart]]
 * [[Commands|EN-Commands]]
-  * Selection
+  * [[Information|EN-Commands#Information]]
 ## Русский
 * [[Установка|RU-Installation]]
 * [[С чего начать|RU-QuickStart]]
