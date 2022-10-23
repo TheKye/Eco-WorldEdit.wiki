@@ -26,3 +26,5 @@ In order for everything to work correctly, you need to install the version of th
 Unzip the archive to the folder where the executable file of your server (EcoServer.exe) is located
 (Steam\steamapps\common\Eco\Eco_Data\Server\)
 
+
+Next [[Quick Start|EN-QuickStart]]
