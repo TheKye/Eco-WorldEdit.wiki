@@ -2,8 +2,8 @@
 In order for everything to work correctly, you need to install the version of the WorldEdit corresponding to the version of the Eco game
 
 ### What My Eco version
-Client - Push ESC or Click Settings in main menu and look at the bottom left corner of the screen
-Server - look at first string in server console
+* Client - Push ESC or Click Settings in main menu and look at the bottom left corner of the screen
+* Server - look at first string in server console
 
 ### Support Eco versions:
 | WE version|type|Eco version|
