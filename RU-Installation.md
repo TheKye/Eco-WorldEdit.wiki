@@ -25,3 +25,5 @@
 ## Как установить WorldEdit
 Распаковать скаченный архив в папку где у Вас находится исполняемый файл сервера (EcoServer.exe)
 (Steam\steamapps\common\Eco\Eco_Data\Server\)
+
+Далее [[С чего начать|RU-QuickStart]]
