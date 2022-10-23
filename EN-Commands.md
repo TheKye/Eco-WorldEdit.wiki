@@ -40,6 +40,10 @@
 /cut | Copies a selection to clipboard and Clear selected area.
 /paste | Pastes a copied selection from clipboard.
 /rotate <degree> | Rotate the clipboard
+```
+
+### Blueprints
+```
 /import <file> | Import Blueprint file into clipboard
 /export <file> | Export the clipboard into a Blueprint file
 ```
