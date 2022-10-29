@@ -4,6 +4,11 @@
 * [[Quick Start|EN-QuickStart]]
 * [[Commands|EN-Commands]]
   * [[Information|EN-Commands#Information]]
+  * [[Navigation|EN-Commands#Navigation]]
+  * [[Selection|EN-Commands#Selection]]
+  * [[Region operations|EN-Commands#Region-operations]]
+  * [[Clipboard|EN-Commands#Clipboard]]
+  * [[Blueprints|EN-Commands#Blueprints]]
 
 ### Русский
 * [[Установка|RU-Installation]]
