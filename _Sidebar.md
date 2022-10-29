@@ -2,6 +2,13 @@
 ### English
 * [[Installation|EN-Installation]]
 * [[Quick Start|EN-QuickStart]]
+  * [[Coordinates|EN-QuickStart#Coordinates]]
+  * [[What it is cuboid|EN-QuickStart#What-it-is-cuboid]]
+  * [[2 points and wand (tool)|EN-QuickStart#2-points-and-wand-(tool)]]
+  * [[Directions|EN-QuickStart#Directions]]
+  * [[Rotate degree|EN-QuickStart#Rotate-degree]]
+  * [[Limits for operate|EN-QuickStart#Limits-for-operate]]
+
 * [[Commands|EN-Commands]]
   * [[Information|EN-Commands#Information]]
   * [[Navigation|EN-Commands#Navigation]]
