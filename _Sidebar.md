@@ -15,6 +15,11 @@
 * [[С чего начать|RU-QuickStart]]
 * [[Команды|RU-Commands]]
   * [[Информация|RU-Commands#Информация]]
+  * [[Навигация|RU-Commands#Навигация]]
+  * [[Выделение|RU-Commands#Выделение]]
+  * [[Операции с выделенной областью|RU-Commands#Операции-с-выделенной-областью]]
+  * [[Работа с буфером|RU-Commands#Работа-с-буфером]]
+  * [[Blueprints|RU-Commands#Blueprints]]
 
 ### Frânsk
 * [[Ynstallaasje|FR-Installation]]
