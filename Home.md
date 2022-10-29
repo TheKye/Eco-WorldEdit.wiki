@@ -4,15 +4,26 @@ Eco-WorldEdit it is Server Plugin for Eco - Global Survival Game from Strange Lo
 
 Eco-WorldEdit is the ultimate map editor to get creative, do not engage in routine. Allows you to modify thousands of blocks in the selected region and use many functions to change the world.
 
-## English
+### English
 * [[Installation|EN-Installation]]
 * [[Quick Start|EN-QuickStart]]
 * [[Commands|EN-Commands]]
   * [[Information|EN-Commands#Information]]
-## Русский
+  * [[Navigation|EN-Commands#Navigation]]
+  * [[Selection|EN-Commands#Selection]]
+  * [[Region operations|EN-Commands#Region-operations]]
+  * [[Clipboard|EN-Commands#Clipboard]]
+  * [[Blueprints|EN-Commands#Blueprints]]
+
+### Русский
 * [[Установка|RU-Installation]]
 * [[С чего начать|RU-QuickStart]]
 * [[Команды|RU-Commands]]
   * [[Информация|RU-Commands#Информация]]
+  * [[Навигация|RU-Commands#Навигация]]
+  * [[Выделение|RU-Commands#Выделение]]
+  * [[Операции с выделенной областью|RU-Commands#Операции-с-выделенной-областью]]
+  * [[Работа с буфером|RU-Commands#Работа-с-буфером]]
+  * [[Blueprints|RU-Commands#Blueprints]]
 
 
