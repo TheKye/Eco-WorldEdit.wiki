@@ -1,5 +1,5 @@
 ![welogo](https://image.modcdn.io/members/f32c/2417046/profile/pr.jpg)
-# Welcome to the Eco-WorldEdit wiki!
+# Welcome to the EcoWorldEdit wiki!
 Eco-WorldEdit it is Server Plugin for Eco - Global Survival Game from Strange Loop Games.
 
 Eco-WorldEdit is the ultimate map editor to get creative, do not engage in routine. Allows you to modify thousands of blocks in the selected region and use many functions to change the world.
