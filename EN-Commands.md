@@ -47,3 +47,8 @@
 /import <file> | Import Blueprint file into clipboard
 /export <file> | Export the clipboard into a Blueprint file
 ```
+
+### Geometry
+```
+/pyramid <height>, [blockType], [style], [clear] | Create pyramid at user position with desired height
+```
