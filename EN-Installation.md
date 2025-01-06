@@ -8,6 +8,11 @@ In order for everything to work correctly, you need to install the version of th
 ### Support Eco versions:
 | WE version|type|Eco version|
 |----------|:-------------:|------:|
+| 2.9.1|BugFix|11.1.3+|
+| 2.9.0|Release|11.1.3+|
+| 2.8.1|BugFix|11.1.0-11.1.2|
+| 2.8.0|Release|11.1.0-11.1.2|
+| 2.7.1|BugFix|11.0.x|
 | 2.7.0|Release|11.0.x|
 | 2.6.3|BugFix|10.1.x|
 | 2.6.2|BugFix|10.0.x|
